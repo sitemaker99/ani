@@ -1,0 +1,20 @@
+:root{ --bg:#0f1724; --card:#0b1220; --muted:#9aa4b2; --accent:#4f46e5; color-scheme:dark; }
+*{box-sizing:border-box}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial; margin:0; background:linear-gradient(180deg,#071023 0%, #07172b 100%); color:#e6eef8; min-height:100vh; display:flex; flex-direction:column;}
+header{padding:24px; display:flex; gap:16px; align-items:center; justify-content:space-between;}
+h1{margin:0; font-size:1.25rem}
+form{display:flex; gap:8px}
+input#q{padding:10px 12px; border-radius:8px; border:1px solid rgba(255,255,255,0.06); width:320px; background:#061226; color:inherit}
+button{padding:10px 12px; border-radius:8px; border:0; background:var(--accent); color:white; cursor:pointer}
+main{padding:16px; flex:1}
+#results{display:grid; grid-template-columns:repeat(auto-fill,minmax(180px,1fr)); gap:16px}
+.card{background:var(--card); border-radius:10px; padding:12px; display:flex; flex-direction:column; gap:8px; align-items:stretch}
+.cover{width:100%; aspect-ratio:2/3; object-fit:cover; border-radius:6px}
+.title{font-weight:600; font-size:0.95rem}
+.meta{color:var(--muted); font-size:0.85rem}
+.btn-row{display:flex; gap:8px; margin-top:auto}
+.small-btn{padding:8px; background:transparent; border:1px solid rgba(255,255,255,0.06); border-radius:8px; cursor:pointer; color:inherit}
+#playerContainer{position:fixed; inset:0; background:rgba(2,6,23,0.8); display:flex; align-items:center; justify-content:center; padding:20px}
+#player{width:min(900px,95%); aspect-ratio:16/9; background:black}
+#closePlayer{position:absolute; top:18px; right:18px; padding:8px 10px; border-radius:8px; background:#111827; color:#fff; border:0; cursor:pointer}
+footer{padding:12px; text-align:center; color:var(--muted); font-size:0.85rem}

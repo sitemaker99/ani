@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Anime Showroom — Legal Trailers & Metadata</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Anime Showroom</h1>
+    <form id="searchForm">
+      <input id="q" placeholder="Search anime (e.g. Naruto)" required />
+      <button type="submit">Search</button>
+    </form>
+  </header>
+
+  <main>
+    <section id="results" aria-live="polite"></section>
+
+    <aside id="playerContainer" hidden>
+      <button id="closePlayer" aria-label="Close player">Close</button>
+      <div id="player"></div>
+    </aside>
+  </main>
+
+  <footer>
+    <small>Uses AniList API for metadata and YouTube for official trailers. This site does not host episodes.</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
