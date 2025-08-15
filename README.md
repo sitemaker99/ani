@@ -1,4 +1,4 @@
-# Anime Showroom — Legal Trailers & Metadata
+# Anime — Trailers & Metadata
 
 This is a simple static site that uses AniList's GraphQL API to search anime metadata and embed official trailers (YouTube) where available.
 
